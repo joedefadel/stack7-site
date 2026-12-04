@@ -1,0 +1,23 @@
+# Stack7
+
+> Senior nearshore software consultancy based in Curitiba, Brazil. A two-person senior team that works in the client's time zone, serving small and medium businesses and small agencies in North America, Europe, the Gulf and Asia-Pacific.
+
+## What we do
+- Rescue of AI-built ("vibe-coded") apps made with Cursor, Lovable, Bolt or v0: stabilize, clean up and make them production-ready
+- Legacy modernization: ASP.NET WebForms, Delphi, Oracle PL/SQL and Java monoliths migrated step by step to modern stacks
+- Integrations and software architecture: REST APIs, message queues, ERPs, payment and logistics providers
+- White-label engineering partner for UX/UI, web design and Shopify agencies (2 to 10 people)
+
+## Team
+- José Carlos Ulchak: engagements and full-stack engineering (Node.js, TypeScript, React, SQL). Building software for Canadian clients since 2020.
+- Joede Fadel: software architect and tech lead, 15+ years (Java, Spring Boot, microservices, cloud).
+
+## Sectors
+Logistics, healthcare, e-commerce, digital ticketing, banking.
+
+## Not a fit
+Equity-only work, branding/design/marketing projects, large projects on very small budgets.
+
+## Contact
+- Email: hello@stack7.dev
+- Website: https://stack7.dev/

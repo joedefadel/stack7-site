@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stack7</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="description" content="Senior nearshore software engineering team from Brazil working in your time zone. We rescue AI-built (vibe-coded) apps, modernize legacy systems and build integrations for SMBs and agencies in North America and Europe.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://stack7.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stack7: senior nearshore software engineering">
+<meta property="og:description" content="Rescue of AI-built apps, legacy modernization and integrations. Senior engineers working in your time zone.">
+<meta property="og:url" content="https://stack7.dev/">
+<meta property="og:image" content="https://stack7.dev/brand/stack7-mark-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stack7","url":"https://stack7.dev/","logo":"https://stack7.dev/brand/stack7-mark-512.png","email":"hello@stack7.dev",
+"description":"Senior nearshore software consultancy: rescue of AI-built (vibe-coded) apps, legacy system modernization, integrations and software architecture for small and medium businesses and agencies.",
+"address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressCountry":"BR"},
+"areaServed":["US","CA","GB","DE","NL","CH","SE","NO","DK","FI","AU","SG","AE"],
+"knowsAbout":["Software architecture","Legacy modernization","Vibe-coded app rescue","API integrations","Node.js","TypeScript","Java","Spring Boot","React","Cloud architecture"],
+"founder":[{"@type":"Person","name":"José Carlos Ulchak","jobTitle":"Engagements and full-stack engineering","sameAs":"https://www.linkedin.com/in/joseulchak/"},{"@type":"Person","name":"Joede Fadel","jobTitle":"Software architect","sameAs":"https://www.linkedin.com/in/joede-baby-fadel-filho-b4463423"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE senior, plain, no-nonsense engineering partner; occasion page but restrained
+   IDEA a transit line map: your system travels from "stuck" to "in production" through fixed stations
+   PICTURE the route map: Diagnose, Stabilize, Scale, Modernize, Run, with a token moving along it
+   COLOUR deep green #00463c hero, lime-white #e6f5c8, coral #ff6f59 for trouble; white below, night #0d1412
+   TYPE Inter Tight 700 + Inter
+   LAYOUT laptop: headline across the top, wide route map under it, proof figures at its foot; phone: stacked, vertical route */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1412);--ink:light-dark(#0c1a17,#e8efec);--mute:light-dark(#4a5a56,#a3b3ae);--line:light-dark(#d7e0dd,#24332f);--soft:light-dark(#f1f6f3,#131e1b);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--acc:light-dark(#00664f,#b9e38a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,56px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff;padding:12px max(5vw,16px);border-bottom:1px solid #ffffff1f}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:700 19px "Inter Tight",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{flex:none;display:block}
+.links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.links a{text-decoration:none;font-size:15px;opacity:.85}
+.links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;white-space:nowrap}
+.btn:focus-visible,.links a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.b1{background:var(--lime);color:var(--green)}
+.b1:hover{background:#fff}
+.b2{border-color:#ffffff66;color:#fff}
+.b2:hover{border-color:#fff}
+.links .btn{min-height:40px;opacity:1}
+.hero{background:var(--green);color:#fff}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;color:#d9ebe4;margin-top:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.fig{position:relative;height:250px;margin-top:40px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:Inter,sans-serif}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:24px;border-top:2px solid #ffffff40;margin-top:28px;padding-top:22px}
+.proof b{display:block;font:700 clamp(30px,3.4vw,42px)/1 "Inter Tight",sans-serif;color:var(--lime)}
+.proof span{font-size:15px;color:#cfe2db}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:40px}
+.sec-head p{color:var(--mute);font-size:17px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.grid4>div{padding:24px 22px 8px 0}
+.grid4>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.grid4 h3{margin-bottom:10px}
+.grid4 p{color:var(--mute);font-size:15.5px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--coral);margin-bottom:8px}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.offer{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px}
+.offer.dark{background:var(--green);color:#fff;border-color:var(--green)}
+.offer.dark .who,.offer.dark li{color:#d9ebe4}
+.who{color:var(--mute);font-size:15px}
+.offer ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.offer li{padding-left:28px;position:relative;font-size:15.5px}
+.offer li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;border:4px solid var(--acc)}
+.offer.dark li::before{border-color:var(--lime)}
+.step{border-top:1px solid var(--line);padding-top:14px;margin-top:auto;font-size:15px}
+.offer.dark .step{border-color:#ffffff33}
+.step b{font-family:"Inter Tight",sans-serif}
+.sectors{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.sectors span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.person{border-top:2px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px}
+.av{width:76px;height:76px;border-radius:50%;background:var(--green);color:var(--lime);display:grid;place-items:center;font:700 26px "Inter Tight",sans-serif}
+.role{color:var(--acc);font-weight:600;margin:4px 0 12px;font-size:15.5px}
+.person p.bio{color:var(--mute);font-size:15.5px}
+.person ul{margin:14px 0 0;padding-left:18px;font-size:15px;display:grid;gap:6px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.stack span{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:2px 9px;font-size:13.5px}
+.li{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;color:var(--acc)}
+.how{background:var(--soft)}
+.howg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.rules{display:grid;gap:22px}
+.rules div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.rules svg{width:44px;height:44px}
+.rules p{color:var(--mute);font-size:15.5px;margin-top:4px}
+.tz{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tz h3{font-size:17px;margin-bottom:4px}
+.tz .note{font-size:13.5px;color:var(--mute);margin-bottom:18px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:12px}
+.row .nm{font-size:14px;font-weight:500;line-height:1.25}
+.row .nm small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.bar{position:relative;height:26px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:6px}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px;background:color-mix(in srgb,var(--acc) 30%,transparent)}
+.bar i.ov{background:var(--acc)}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-left:calc(8.5em + 12px)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.nofit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.nofit div{border-left:3px solid var(--coral);padding-left:16px}
+.nofit p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.end{background:var(--green);color:#fff}
+.endg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.end p{color:#d9ebe4;margin-top:14px;font-size:17px}
+.contact{background:#ffffff12;border:1px solid #ffffff33;border-radius:14px;padding:24px;display:grid;gap:12px}
+.contact .addr{font:600 18px "Inter Tight",sans-serif;color:var(--lime);overflow-wrap:anywhere}
+footer{background:#00332c;color:#b8d2c9;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4>div:nth-child(3){border-left:0;padding-left:0}.grid4>div:nth-child(n+3){border-top:1px solid var(--line)}.howg,.endg{grid-template-columns:minmax(0,1fr)}.nofit{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.links a:not(.btn){display:none}.sec-head,.offers,.team{grid-template-columns:minmax(0,1fr)}.fig{height:430px}}
+@media(max-width:520px){.grid4{grid-template-columns:minmax(0,1fr)}.grid4>div,.grid4>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.grid4>div:first-child{border-top:0}.person{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:6.5em minmax(0,1fr)}.axis{margin-left:calc(6.5em + 12px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tok{display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#e6f5c8"/><path d="M17 16H46L28.3 49" fill="none" stroke="#00463c" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 28H27M17 39H22" stroke="#00463c" stroke-width="7.5" stroke-linecap="round" opacity=".55"/><circle cx="47.5" cy="42.5" r="5" fill="#ff6f59"/></svg><span class="brand">stack<span style="color:var(--coral)">7</span></span></a>
+  <div class="links">
+    <a href="#problems">What we fix</a>
+    <a href="#services">Services</a>
+    <a href="#team">Team</a>
+    <a href="#how">How we work</a>
+    <a class="btn b1" href="#contact">Book a call</a>
+  </div>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <h1>Senior engineers for software that has to survive production.</h1>
+  <p class="lead">A two-person senior team in Brazil that works on your time zone, not ours. We rescue AI-built apps that stalled, modernize legacy systems nobody wants to touch, and own the integrations that keep breaking. Small and medium businesses hire us directly; agencies hire us as their engineering arm.</p>
+  <div class="cta">
+    <a class="btn b1" href="#contact">Book a 30-minute call</a>
+    <a class="btn b2" href="#agencies">Partner with us as an agency</a>
+  </div>
+  <div class="fig" id="route" role="img" aria-label="Route from a stuck system to production: Diagnose, Stabilize, Scale, Modernize, Run"><svg></svg></div>
+  <div class="proof">
+    <div><b>25+ years</b><span>of combined hands-on engineering</span></div>
+    <div><b>Since 2020</b><span>shipping production software for clients in Québec, Canada</span></div>
+    <div><b>5 sectors</b><span>logistics, healthcare, e-commerce, digital ticketing, banking</span></div>
+    <div><b>Your time zone</b><span>we work on your clock, in North America or Europe</span></div>
+  </div>
+</div></header>
+
+<section class="band" id="problems"><div class="wrap">
+  <div class="sec-head">
+    <h2>We get called when the software works on a demo and fails on a Tuesday.</h2>
+    <p>No juniors learning on your project and no endless discovery phase. The people you talk to are the people writing and reviewing the code.</p>
+  </div>
+  <div class="grid4">
+    <div><span class="tag">Vibe-coded</span><h3>AI-built apps that hit a wall</h3><p>Built fast with Cursor, Lovable, Bolt or v0, and now it's slow, insecure, or every new feature breaks two old ones. We find what's load-bearing, fix it and make it maintainable without a full rewrite.</p></div>
+    <div><span class="tag">Legacy</span><h3>Systems too important to replace in one go</h3><p>ASP.NET WebForms, Delphi, Oracle PL/SQL, Java monoliths. We migrate business rules step by step to modern stacks and keep functional parity and data integrity along the way.</p></div>
+    <div><span class="tag">Integrations</span><h3>APIs, queues and ERPs that don't talk</h3><p>REST APIs, message queues (SQS, WebSphere MQ), payment and logistics providers, internal ERPs. Designed so a timeout at 3 a.m. doesn't become a support ticket at 9.</p></div>
+    <div><span class="tag">Scale</span><h3>Systems that slow down as you grow</h3><p>Slow pages, N+1 queries, jobs that time out, no monitoring, deploys everyone is afraid of. We fix the bottlenecks and put the basics in place so growth stops being scary.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <h2>Two ways to work with us</h2>
+    <p>Direct, for companies that own the product. White-label, for agencies that own the client.</p>
+  </div>
+  <div class="offers">
+    <article class="offer" id="direct">
+      <span class="tag">For SMBs and founders</span>
+      <h3 style="font-size:26px">Production readiness and modernization</h3>
+      <p class="who">For companies with an app that got them to launch but won't get them to scale, or a legacy system the business depends on.</p>
+      <ul>
+        <li>Rescue of AI-built apps: stabilize, clean up and make them ready for real users</li>
+        <li>Legacy modernization and migrations, step by step, without stopping the business</li>
+        <li>Integrations, APIs and architecture for products that need to scale</li>
+        <li>Monthly retainer for ongoing engineering and on-call ownership</li>
+      </ul>
+      <p class="step"><b>First step:</b> a 30-minute call. Before quoting a fixed price on existing code, we do a short, paid code review so the estimate is real, not a guess.</p>
+    </article>
+    <article class="offer dark" id="agencies">
+      <span class="tag" style="color:var(--lime)">For agencies of 2 to 10 people</span>
+      <h3 style="font-size:26px;color:#fff">Nearshore engineering partner</h3>
+      <p class="who">For UX/UI, web design and Shopify studios in North America and Europe that win projects needing more backend and architecture than the team has in-house.</p>
+      <ul>
+        <li>White-label: we work under your brand, in your Slack and your repos</li>
+        <li>Custom backends, Shopify apps and integrations, APIs behind your designs</li>
+        <li>Architecture review before you commit to a scope or a price</li>
+        <li>NDA by default; the client relationship stays yours</li>
+      </ul>
+      <p class="step"><b>First step:</b> a 30-minute call about a project in your pipeline, before you send the proposal.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="team" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <h2>The team is two senior engineers. That's the point.</h2>
+    <p>One owns the client relationship and full-stack delivery, the other owns architecture and technical decisions. Clear owners, no hand-offs to people you've never met.</p>
+  </div>
+  <div class="team">
+    <div class="person">
+      <div class="av">JC</div>
+      <div>
+        <h3>José Carlos Ulchak</h3>
+        <p class="role">Engagements and full-stack engineering</p>
+        <p class="bio">10+ years across the software lifecycle, from systems analyst and team lead in healthcare to backend engineer for a Canadian logistics company. Works where messy business rules meet modern, type-safe code.</p>
+        <ul>
+          <li>Led the migration of dispatch and order-management rules from a legacy Delphi platform to Node.js, TypeScript and Fastify for a courier company in Québec</li>
+          <li>Modernized ASP.NET WebForms (VB.NET) apps into modular components, with security hardening and a new Tailwind UI</li>
+          <li>Moved critical healthcare modules from a monolith to Spring Boot</li>
+        </ul>
+        <div class="stack"><span>Node.js</span><span>TypeScript</span><span>Fastify</span><span>React</span><span>PostgreSQL</span><span>MSSQL</span><span>Oracle</span><span>AWS Lambda / SQS</span><span>GCP</span><span>Python</span></div>
+        <a class="li" href="https://www.linkedin.com/in/joseulchak/">LinkedIn profile</a>
+      </div>
+    </div>
+    <div class="person">
+      <div class="av">JF</div>
+      <div>
+        <h3>Joede Fadel</h3>
+        <p class="role">Software architecture and technical lead</p>
+        <p class="bio">15+ years building mission-critical systems, including seven as software architect and tech lead. Designs for scale, security and availability from day one, not after the first outage.</p>
+        <ul>
+          <li>Designed cloud-first infrastructure, environments, monitoring and migration paths off legacy systems</li>
+          <li>Led multidisciplinary teams and turned business requirements into non-functional requirements and architecture</li>
+          <li>Consulting background at Capgemini and NTT DATA; healthcare and public-sector systems</li>
+        </ul>
+        <div class="stack"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>Cloud architecture</span><span>WebSphere MQ</span><span>WildFly</span><span>Oracle / PL-SQL</span><span>NoSQL</span></div>
+        <a class="li" href="https://www.linkedin.com/in/joede-baby-fadel-filho-b4463423">LinkedIn profile</a>
+      </div>
+    </div>
+  </div>
+  <div class="sectors"><span>Logistics and dispatch</span><span>Healthcare</span><span>E-commerce</span><span>Digital ticketing</span><span>Banking</span></div>
+</div></section>
+
+<section class="band how" id="how"><div class="wrap howg">
+  <div>
+    <h2>On your clock, async by design</h2>
+    <p style="color:var(--mute);margin:16px 0 28px;font-size:17px">We shift our working day to match yours, so we're online when your team is. Between meetings we work in focused blocks and communicate in writing.</p>
+    <div class="rules">
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="var(--acc)" stroke-width="4"/><path d="M22 12v11l7 5" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Clear response times</h3><p>Messages answered within one business day, production incidents faster under a retainer. Agreed in writing, not implied.</p></div></div>
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="9" width="34" height="28" rx="5" fill="none" stroke="var(--acc)" stroke-width="4"/><path d="M5 18h34M15 5v8M29 5v8" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Fixed meeting windows</h3><p>Standing slots inside your business day for reviews and decisions. Everything else happens in writing, so nothing lives in someone's head.</p></div></div>
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M10 6h18l8 8v24H10z" fill="none" stroke="var(--acc)" stroke-width="4" stroke-linejoin="round"/><path d="M16 22h14M16 29h10" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Weekly written updates</h3><p>What shipped, what's next, what's at risk. Your code, repos and documentation are yours from the first commit.</p></div></div>
+    </div>
+  </div>
+  <div class="tz">
+    <h3>We adjust our hours to yours</h3>
+    <p class="note">Your business day (9:00 to 18:00 local) shown in UTC, December times. Our working day moves with it.</p>
+    <div id="tz"></div>
+    <div class="axis"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+    <div class="legend"><span><i style="background:var(--acc)"></i>Your business hours, covered by us</span></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="sec-head">
+    <h2>Where we're not the right fit</h2>
+    <p>Saying this up front saves both sides a call.</p>
+  </div>
+  <div class="nofit">
+    <div><h3>Equity instead of cash</h3><p>We like startups, but we work on paid engagements only.</p></div>
+    <div><h3>Branding, design and marketing</h3><p>We build solid front ends, but we're engineers, not a creative agency. If you need design, we'll happily work alongside your designer.</p></div>
+    <div><h3>Large projects on a tiny budget</h3><p>If the plan is the cheapest bid on a big rebuild, we're not it. We price for senior work and say no to scopes we can't do properly.</p></div>
+  </div>
+</div></section>
+
+<section class="band end" id="contact"><div class="wrap endg">
+  <div>
+    <h2 style="color:#fff">Tell us what's stuck. We'll tell you honestly whether we can help.</h2>
+    <p>Send a short note with what the system does, what's going wrong and your timeline. You'll get a reply within one business day, and if we're not the right team we'll say so.</p>
+  </div>
+  <div class="contact">
+    <a class="btn b1" href="mailto:hello@stack7.dev?subject=Project%20inquiry" style="justify-self:start">Email us</a>
+    <span class="addr">hello@stack7.dev</span>
+    <span style="color:#d9ebe4;font-size:15px">Or reach José Carlos or Joede directly on LinkedIn.</span>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span><span class="brand">Stack7</span> · Curitiba, Brazil · Serving clients in North America, Europe, the Gulf and Asia-Pacific, on their time zone</span><span>stack7.dev</span></div></footer>
+
+<script>
+{
+const s=document.querySelector('#route svg');
+const st=[["Diagnose","read the code, map the risks"],["Stabilize","stop the bleeding"],["Scale","performance and reliability"],["Modernize","refactor, migrate, integrate"],["Run","retainer or clean hand-off"]];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const vert=W<560;let o='';
+  if(!vert){
+    const x0=70,x1=W-40,y=H*0.52,dx=(x1-x0)/(st.length);
+    o+=`<text x="0" y="${y-40}" fill="#ff6f59" font-size="14" font-weight="600">Today</text>`;
+    o+=`<path d="M10 ${y} H${x0}" stroke="#ff6f59" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 16"/>`;
+    o+=`<path id="ln" d="M${x0} ${y} H${x1}" stroke="#e6f5c8" stroke-width="10" stroke-linecap="round"/>`;
+    st.forEach((d,i)=>{const x=x0+dx*(i+.5);const up=i%2==0;
+      o+=`<circle cx="${x}" cy="${y}" r="15" fill="#00463c" stroke="#e6f5c8" stroke-width="6"/>`;
+      o+=`<text x="${x}" y="${up?y-38:y+52}" text-anchor="middle" fill="#fff" font-size="${W<820?15:18}" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${d[0]}</text>`;
+      o+=`<text x="${x}" y="${up?y-18:y+72}" text-anchor="middle" fill="#b9d6cc" font-size="14">${W<820&&d[1].length>18?d[1].split(',')[0].split(' and ')[0]:d[1]}</text>`;});
+    o+=`<path d="M${x1-14} ${y-12} l14 12 l-14 12" fill="none" stroke="#e6f5c8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+    o+=`<circle class="tok" r="7" fill="#ff6f59"><animateMotion dur="7s" repeatCount="indefinite" path="M${x0} ${y} H${x1-20}"/></circle>`;
+  }else{
+    const x=34,y0=30,y1=H-20,dy=(y1-y0)/st.length;
+    o+=`<path d="M${x} 0 V${y0}" stroke="#ff6f59" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 14"/>`;
+    o+=`<path d="M${x} ${y0} V${y1}" stroke="#e6f5c8" stroke-width="10" stroke-linecap="round"/>`;
+    st.forEach((d,i)=>{const y=y0+dy*(i+.5);
+      o+=`<circle cx="${x}" cy="${y}" r="14" fill="#00463c" stroke="#e6f5c8" stroke-width="6"/>`;
+      o+=`<text x="${x+34}" y="${y-2}" fill="#fff" font-size="17" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${d[0]}</text>`;
+      o+=`<text x="${x+34}" y="${y+18}" fill="#b9d6cc" font-size="14">${d[1]}</text>`;});
+    o+=`<circle class="tok" r="7" fill="#ff6f59"><animateMotion dur="7s" repeatCount="indefinite" path="M${x} ${y0} V${y1-10}"/></circle>`;
+  }
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const zones=[["Los Angeles, Vancouver","UTC−8",17,26],["New York, Toronto","UTC−5",14,23],["London","UTC+0",9,18],["Amsterdam, Berlin, Zurich","UTC+1",8,17],["Dubai","UTC+4",5,14],["Singapore","UTC+8",1,10],["Sydney","UTC+11",-2,7]];
+const pc=h=>(h/24*100).toFixed(2)+'%';
+document.getElementById('tz').innerHTML=zones.map(z=>{
+  const seg=[];let a=z[2],b=z[3];
+  if(a<0){seg.push([a+24,24]);a=0}
+  if(b>24){seg.push([0,b-24]);b=24}
+  seg.push([a,b]);
+  const bars=seg.map(s=>`<i class="ov" style="left:${pc(s[0])};width:${pc(s[1]-s[0])}"></i>`).join('');
+  return `<div class="row"><span class="nm">${z[0]}<small>${z[1]}</small></span><div class="bar">${bars}</div></div>`;
+}).join('');
+}
+</script>
+</body>
+</html>
